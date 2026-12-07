@@ -1,0 +1,6 @@
+{
+  "name": "Untukmu — Kata & Foto Kesembuhan",
+  "description": "Halaman foto dan kata-kata hangat penuh doa untuk pacar perempuan yang sedang sakit. Copyright FRHNPRODUCTION.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
